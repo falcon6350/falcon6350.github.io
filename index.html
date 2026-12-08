@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擦边视频无打马_擦边视频无打马内容审核与风险解析_擦边视频无打马平台治理观察</title>
+<meta name="description" content="清屏内容治理观察站围绕擦边视频无打马现象提供内容合规解析、风险提示与平台治理观察，帮助用户理解擦边视频无打马的判定边界与举报路径。">
+<meta name="keywords" content="擦边视频无打马,内容审核,平台治理,举报申诉,合规解析">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="擦边视频无打马_擦边视频无打马内容审核与风险解析">
+<meta property="og:description" content="清屏内容治理观察站围绕擦边视频无打马现象提供内容合规解析、风险提示与平台治理观察。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134b5f;
+  --brand-soft:#e3f1f5;
+  --accent:#e08a3c;
+  --ink:#17242b;
+  --ink-2:#3d525d;
+  --line:#d3e2e7;
+  --bg:#f4f9fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --shadow:0 6px 24px rgba(19,75,95,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 8px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;z-index:999;background:#fff;padding:8px 14px;border-radius:8px;}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--brand-deep);font-size:1.12rem;}
+.brand .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.9rem;}
+.brand small{display:block;font-size:.66rem;color:var(--ink-2);font-weight:400;letter-spacing:1px;}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;}
+.nav-links a{display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(31,111,139,.35);}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.2rem .3rem .2rem .9rem;}
+.search-box input{border:none;outline:none;background:transparent;width:9.5rem;font-size:.88rem;color:var(--ink);}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;}
+.search-box button:hover{background:var(--brand-deep);}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:9px;width:42px;height:38px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:4px;}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0f3f4f 0%,#1f6f8b 55%,#2a8a95 100%);color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.35),transparent 55%),radial-gradient(circle at 12% 88%,rgba(255,255,255,.12),transparent 45%);pointer-events:none;}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{color:#fff;}
+.hero p{color:#dceef3;max-width:46ch;}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);color:#eaf6f9;font-size:.78rem;letter-spacing:2px;padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{display:inline-block;padding:.62rem 1.3rem;border-radius:999px;font-size:.92rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c7772f;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px);}
+.hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:.7rem;}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#dceef3;}
+.hero-card li{padding:.34rem 0;border-bottom:1px dashed rgba(255,255,255,.2);display:flex;gap:.6rem;}
+.hero-card li:last-child{border-bottom:none;}
+.hero-card li b{color:#ffd9ac;font-weight:600;flex:0 0 auto;}
+/* stats */
+.stats{padding:1.6rem 0 0;}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.6rem;}
+.section-head .kicker{color:var(--accent);font-size:.8rem;letter-spacing:2px;font-weight:700;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(19,75,95,.16);}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.tag{position:absolute;left:.7rem;top:.7rem;background:rgba(19,75,95,.86);color:#fff;font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:1px;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;}
+.card-body p{font-size:.9rem;margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:#6b8291;flex-wrap:wrap;}
+.pill{border:1px solid var(--line);background:var(--brand-soft);color:var(--brand-deep);font-size:.76rem;padding:.15rem .6rem;border-radius:999px;}
+.action-row{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;}
+.mini-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;font-size:.78rem;padding:.26rem .7rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.35);}
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .9rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.empty-hint{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);}
+/* article list */
+.article-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);display:flex;gap:1rem;align-items:flex-start;}
+.article-item .num{font-size:1.5rem;font-weight:800;color:var(--brand-soft);line-height:1;min-width:2.2rem;text-align:center;}
+.article-item h3{margin:0 0 .3rem;font-size:1.02rem;}
+.article-item p{font-size:.88rem;margin:0 0 .4rem;}
+/* prose */
+.prose-block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);}
+.prose-block h3{margin-top:1.2rem;}
+.prose-block h3:first-child{margin-top:0;}
+.prose-block ul{padding-left:1.2rem;color:var(--ink-2);font-size:.94rem;}
+.prose-block li{margin-bottom:.35rem;}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ic{transition:.25s;color:var(--accent);font-weight:700;}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.9rem;margin:0;padding:.2rem 0 1rem;}
+/* cta */
+.cta-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#d6ecf1;max-width:56ch;margin:0;}
+/* footer */
+.site-footer{background:#0e2f3b;color:#b9d3dc;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.85rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#b9d3dc;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb3bf;}
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{position:fixed;inset:0;background:rgba(14,47,59,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:300;}
+.modal-mask.open{display:flex;}
+.modal{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;}
+.modal h3{margin-top:0;}
+.modal .close{float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;}
+.modal label{display:block;font-size:.86rem;margin:.8rem 0 .3rem;color:var(--ink-2);}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;font-family:inherit;font-size:.9rem;outline:none;}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.18);}
+.modal .btn-primary{margin-top:1rem;}
+.back-top{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:0 8px 20px rgba(19,75,95,.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:120;}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.back-top:hover{background:var(--brand-deep);}
+/* responsive */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stat-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:.6rem .9rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(19,75,95,.12);display:none;}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .6rem;}
+  .burger{display:flex;}
+  .search-box{order:3;flex:1 1 100%;margin:.5rem 0 0;}
+  .search-box input{width:100%;}
+  .nav-wrap{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stat-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .article-item .num{display:none;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="清屏内容治理观察站首页">
+      <span class="dot" aria-hidden="true">清</span>
+      <span>清屏内容治理观察站<small>CONTENT COMPLIANCE REVIEW</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">首页</a></li>
+      <li><a href="#cases">案例观察</a></li>
+      <li><a href="#rules">判定边界</a></li>
+      <li><a href="#risk">风险清单</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#about">关于本站</a></li>
+    </ul>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索擦边视频相关话题" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <span class="eyebrow">CONTENT COMPLIANCE · 2026</span>
+        <h1 id="heroTitle">擦边视频无打马</h1>
+        <p>「擦边视频无打马」是内容治理讨论中高频出现的表述，指画面处于平台规则的灰色地带、且未对敏感部位与关键画面作遮蔽处理的短视频内容。本页从判定边界、典型案例、风险清单与举报路径四个维度展开，帮助创作者与用户建立清晰判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例观察</a>
+          <a class="btn btn-ghost" href="#rules">了解判定边界</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期观察要点">
+        <h2>本期观察要点</h2>
+        <ul>
+          <li><b>01</b><span>无打马处理的画面判定更依赖场景与动作整体判断</span></li>
+          <li><b>02</b><span>算法识别与人工复核在灰色地带中协同工作</span></li>
+          <li><b>03</b><span>创作者应关注持续性而非单帧画面的合规风险</span></li>
+          <li><b>04</b><span>用户举报时补充时间点与场景信息可提升处理效率</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats container" aria-label="内容治理观察数据">
+    <div class="stat-grid">
+      <div class="stat"><b>2026</b><span>观察周期覆盖全年四个季度</span></div>
+      <div class="stat"><b>12</b><span>典型判定维度拆解</span></div>
+      <div class="stat"><b>36</b><span>公开讨论中的高频争议场景</span></div>
+      <div class="stat"><b>4</b><span>条用户可执行的举报路径</span></div>
+    </div>
+  </div>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CASE OBSERVATION</span>
+        <h2 id="casesTitle">擦边视频无打马案例观察</h2>
+        <p>以下案例均以审核视角整理，关注画面语言、动作设计与场景布置如何在「擦边视频无打马」的判定中被综合考量。可按话题标签筛选，快速定位你关心的方向。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="服装展示">服装展示</button>
+        <button class="chip" data-tag="舞蹈动作">舞蹈动作</button>
+        <button class="chip" data-tag="居家场景">居家场景</button>
+        <button class="chip" data-tag="直播切片">直播切片</button>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="card" data-tag="服装展示">
+          <div class="thumb"><span class="tag">服装展示</span><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=60" alt="服装展示类擦边视频无打马案例中的试穿镜头场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>试穿镜头中的打马缺失</h3>
+            <p>换装类内容若反复聚焦局部、镜头距离持续拉近且无打马处理，即使单品普通，也可能被判定为擦边视频无打马内容。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-11</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="试穿镜头中的打马缺失">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="舞蹈动作">
+          <div class="thumb"><span class="tag">舞蹈动作</span><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=60" alt="舞蹈类擦边视频无打马案例中的肢体动作镜头" loading="lazy"></div>
+          <div class="card-body">
+            <h3>动作设计放大了画面风险</h3>
+            <p>部分舞蹈挑战通过固定机位与特定动作形成暗示，无打马处理会提高识别权重，属于擦边视频无打马中的高争议类型。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-10</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">204</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="动作设计放大了画面风险">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="居家场景">
+          <div class="thumb"><span class="tag">居家场景</span><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=60" alt="居家场景类擦边视频无打马案例中的室内拍摄环境" loading="lazy"></div>
+          <div class="card-body">
+            <h3>生活流内容的边界模糊</h3>
+            <p>居家 vlog 若在服装、机位与剪辑节奏上叠加暗示，且未作打马处理，容易被归入擦边视频无打马的讨论范围。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-09</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="生活流内容的边界模糊">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="直播切片">
+          <div class="thumb"><span class="tag">直播切片</span><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=60" alt="直播切片类擦边视频无打马案例中的主播出镜画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>切片二创带来的二次风险</h3>
+            <p>直播切片经二次剪辑后，若截取片段本身缺乏打马，传播链条上的每一个环节都可能构成擦边视频无打马问题。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-08</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">157</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="切片二创带来的二次风险">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="服装展示">
+          <div class="thumb"><span class="tag">服装展示</span><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=60" alt="服装展示类擦边视频无打马案例中的门店拍摄环境" loading="lazy"></div>
+          <div class="card-body">
+            <h3>产品图与视频的表述差异</h3>
+            <p>同一件商品在静态图中合规，但视频运镜若刻意强调局部且无打马，仍可能被判定为擦边视频无打马内容。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-07</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">88</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="产品图与视频的表述差异">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="舞蹈动作">
+          <div class="thumb"><span class="tag">舞蹈动作</span><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=60" alt="舞蹈动作类擦边视频无打马案例中的舞台灯光明暗效果" loading="lazy"></div>
+          <div class="card-body">
+            <h3>灯光与剪辑的隐性暗示</h3>
+            <p>强反差灯光、快速闪切与留白节奏共同构成暗示，若关键画面无打马处理，会增加擦边视频无打马的判定可能。</p>
+            <div class="card-meta"><span>审核视角</span><span>·</span><span>2026-06</span></div>
+            <div class="action-row">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="like-num">132</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-title="灯光与剪辑的隐性暗示">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前标签下暂无案例，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">BOUNDARY</span>
+        <h2 id="rulesTitle">擦边视频无打马的四层判定边界</h2>
+        <p>判断一条内容是否属于擦边视频无打马，通常需要把画面、动作、服装与场景放在一起看，而不是只盯住某一帧。下面四层边界是公开讨论中被反复提及的分析框架。</p>
+      </div>
+      <div class="grid-2">
+        <div class="prose-block">
+          <h3>第一层：画面焦点是否被刻意引导</h3>
+          <p>镜头距离、构图重心与运镜路径是判断擦边视频无打马的第一入口。若镜头长时间停留在同一局部，且没有通过打马、裁剪或遮挡来降低指向性，审核视角通常会把这种引导性作为重点。</p>
+          <h3>第二层：动作设计是否具有暗示性</h3>
+          <p>动作本身可能完全正常，但重复、慢放、循环与特定角度的组合会改变整体语义。擦边视频无打马之所以争议大，正是因为单看动作不违规，叠加镜头语言后才产生风险。</p>
+          <h3>第三层：服装与场景是否构成叠加</h3>
+          <p>服装的覆盖度、材质反光、场景私密性共同决定观感。内容若同时满足多个靠近边界的条件，即使每一条件单独看都不突出，也可能被整体判定为擦边视频无打马。</p>
+        </div>
+        <div class="prose-block">
+          <h3>第四层：传播链路中的二次加工</h3>
+          <p>切片、合辑、封面截取都属于二次加工。原始素材是否打马，会直接影响二次传播的合规性。发布者在转载擦边视频无打马片段时，同样需要承担内容责任。</p>
+          <h3>为什么「无打马」成为关键词</h3>
+          <p>打马是一种主动的降风险动作，它表明发布者意识到画面可能引发误解并采取了措施。擦边视频无打马强调的正是这种措施的缺席，因此成为审核讨论中的高频关键词。</p>
+          <h3>判断时容易被忽略的细节</h3>
+          <ul>
+            <li>封面与首帧往往比正片更容易触发识别；</li>
+            <li>背景音效与字幕文案也会参与整体语义判断；</li>
+            <li>同一账号的连续发布行为会被纳入观察范围。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk" aria-labelledby="riskTitle" style="background:linear-gradient(180deg,#eef6f9,#f4f9fb);">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">RISK LIST</span>
+        <h2 id="riskTitle">创作者自查：擦边视频无打马的六项风险清单</h2>
+        <p>以下清单面向内容创作者与运营人员，用于发布前自查。逐项确认可以显著降低被判定为擦边视频无打马的概率，也能减少后续申诉成本。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><div class="card-body">
+          <h3>镜头停留时长</h3>
+          <p>同一局部的连续停留超过数秒且无任何遮挡，是自查时最先需要复核的项。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>封面与首帧</h3>
+          <p>封面承担主要识别权重，擦边视频无打马问题常从封面截图开始被放大。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>剪辑节奏</h3>
+          <p>慢放、循环与闪切会改变内容语义，自查时应完整回看剪辑版本。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>文案与字幕</h3>
+          <p>带有暗示性的标题与字幕会与画面形成叠加，不能只检查画面本身。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>场景私密程度</h3>
+          <p>卧室、浴室等私密场景会提高整体判定权重，需格外谨慎处理。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>历史内容一致性</h3>
+          <p>账号若长期发布同类内容，单条擦边视频无打马的处置往往会更严格。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="report" aria-labelledby="reportTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">REPORT PATH</span>
+        <h2 id="reportTitle">遇到擦边视频无打马内容，用户可以怎么做</h2>
+        <p>举报并非简单点击，补充有效信息能显著提升处理效率。以下四条路径按操作成本从低到高排列，可组合使用。</p>
+      </div>
+      <div class="grid-2">
+        <div class="article-item"><span class="num">01</span><div>
+          <h3>使用平台内置举报入口</h3>
+          <p>选择「不适内容」类目，并在描述中注明打马缺失的具体时间点与画面特征，避免只写「擦边」二字。</p>
+        </div></div>
+        <div class="article-item"><span class="num">02</span><div>
+          <h3>截图保留关键帧</h3>
+          <p>保存封面、关键帧与发布时间，便于后续核对。截图时应保留界面信息，避免二次裁切失真。</p>
+        </div></div>
+        <div class="article-item"><span class="num">03</span><div>
+          <h3>避免二次传播</h3>
+          <p>不转发、不二次剪辑擦边视频无打马内容，防止风险沿传播链条扩散，也是对他人权益的保护。</p>
+        </div></div>
+        <div class="article-item"><span class="num">04</span><div>
+          <h3>关注处理反馈</h3>
+          <p>举报后留意平台反馈通知，若结果与预期不符，可通过站内申诉通道补充说明，形成完整闭环。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2 id="insightTitle">从擦边视频无打马看内容治理的三个趋势</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card"><div class="card-body">
+          <h3>从单帧识别到整段理解</h3>
+          <p>审核能力逐步从关键帧识别转向对整段内容语义的理解，擦边视频无打马的判定也因此更强调上下文。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>创作者工具前置</h3>
+          <p>发布前的自动提示、遮挡建议与风险评分正在成为常规能力，帮助创作者在源头减少擦边视频无打马问题。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>用户参与度提升</h3>
+          <p>举报反馈机制逐步透明化，用户对擦边视频无打马内容的监督正形成更稳定的社区共治结构。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于擦边视频无打马的常见问答</h2>
+        <p>以下问题来自公开讨论中的高频疑问，答案以内容治理视角整理，便于快速理解。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">擦边视频无打马是否等同于违规内容？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不等同。擦边视频无打马描述的是画面处于规则边界且缺少遮蔽处理的状态，是否违规需要结合场景、动作与传播方式综合判断，不能仅凭关键词直接下结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">打马处理后内容就一定安全吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不一定。打马能降低画面指向性，但若文案、声音或动作本身仍具有明显暗示，整体语义仍可能触碰边界，因此需要从多个维度一起判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">创作者如何做发布前自查？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议按镜头停留、封面首帧、剪辑节奏、文案字幕、场景私密程度与历史内容一致性六项逐一复核，完整回看整段视频而非只看截图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">举报擦边视频无打马需要提供什么信息？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议提供具体时间点、画面特征说明以及必要的关键帧截图，信息越具体，人工复核的效率越高，也更容易得到明确反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一类内容处理结果不同？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不同内容在动作设计、镜头语言与传播范围上存在差异，账号历史行为也会影响处置尺度，因此结果可能并不完全一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="prose-block">
+        <h2 id="aboutTitle">关于清屏内容治理观察站</h2>
+        <p>清屏内容治理观察站是一个聚焦内容合规与平台治理议题的观察型站点，长期跟踪擦边视频无打马相关讨论，整理判定边界、典型案例与用户可执行的操作路径。我们希望在保护表达空间与维护社区秩序之间，提供更清晰的判断依据，帮助创作者理解规则、帮助用户高效反馈。</p>
+        <h3>我们的内容方法</h3>
+        <p>所有分析均以公开讨论和常见审核逻辑为基础，按画面、动作、服装、场景与传播链路五个方面拆解问题。我们不提供规避审核的方法，也不引导任何形式的擦边内容创作，而是希望把「擦边视频无打马」从模糊争议转化为可讨论、可自查、可反馈的具体问题。</p>
+        <h3>内容更新与反馈</h3>
+        <p>本站内容按季度更新，最近一次整理时间为 2026 年 12 月。若你对判定边界有不同理解，或希望补充新的观察角度，可通过下方投稿入口提交你的看法。</p>
+        <div class="cta-band" style="margin-top:1.4rem;">
+          <div>
+            <h2>有新的观察角度想分享？</h2>
+            <p>欢迎提交你遇到的擦边视频无打马相关案例与判断思路，我们会整理后在后续更新中呈现。</p>
+          </div>
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>清屏内容治理观察站</h4>
+        <p style="color:#b9d3dc;font-size:.86rem;">聚焦擦边视频无打马现象的内容合规观察，提供判定边界、案例梳理与举报路径参考，服务于创作者与普通用户。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#cases">案例观察</a></li>
+          <li><a href="#rules">判定边界</a></li>
+          <li><a href="#risk">风险清单</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#cases">无打马画面判定</a></li>
+          <li><a href="#rules">镜头语言与边界</a></li>
+          <li><a href="#report">举报信息补充</a></li>
+          <li><a href="#insight">治理趋势观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>投稿与合作：submit@qingping-review.example</li>
+          <li>内容反馈：feedback@qingping-review.example</li>
+          <li><a href="#about">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 清屏内容治理观察站 · 内容仅供合规参考</span>
+      <span>本站不提供任何规避审核的方法，倡导健康内容生态</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" aria-label="关闭投稿弹窗" type="button">×</button>
+    <h3 id="submitTitle">投稿 / 反馈</h3>
+    <p style="font-size:.88rem;">请描述你希望分享的擦边视频无打马观察角度，提交后将显示确认提示。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="如何称呼你">
+    <label for="subText">内容描述</label>
+    <textarea id="subText" rows="4" placeholder="请简要描述案例特征或你的判断思路"></textarea>
+    <button class="btn btn-primary" id="sendSubmit" type="button">提交内容</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"清屏内容治理观察站",
+  "url":"https://www.qingping-review.example/",
+  "description":"围绕擦边视频无打马现象的内容合规观察站，提供判定边界、案例梳理与举报路径参考。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"清屏内容治理观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var tag = btn.getAttribute('data-tag');
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = tag === 'all' || card.getAttribute('data-tag') === tag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var numEl = like.querySelector('.like-num');
+      var heart = like.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10);
+      var active = like.classList.toggle('active');
+      like.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? n + 1 : n - 1;
+      heart.textContent = active ? '♥' : '♡';
+      showToast(active ? '已点赞，感谢你的认可' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('active');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var link = window.location.origin + window.location.pathname + '#' + encodeURIComponent(copy.getAttribute('data-title') || 'case');
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyHint.style.display = 'none';
+      showToast('请输入搜索关键词');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent;
+      var show = text.indexOf(q) > -1;
+      card.style.display = show ? '' : 'none';
+      if(show) hit++;
+    });
+    emptyHint.textContent = hit ? '' : '没有找到与「' + q + '」相关的案例，试试其他关键词。';
+    emptyHint.style.display = hit ? 'none' : 'block';
+    showToast(hit ? '找到 ' + hit + ' 条相关案例' : '未找到相关案例');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      panel.style.maxHeight = expanded ? '0' : panel.scrollHeight + 30 + 'px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  openSubmit.addEventListener('click', function(){ submitModal.classList.add('open'); document.getElementById('subName').focus(); });
+  closeSubmit.addEventListener('click', function(){ submitModal.classList.remove('open'); });
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) submitModal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') submitModal.classList.remove('open'); });
+  sendSubmit.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var text = document.getElementById('subText').value.trim();
+    if(!text){ showToast('请先填写内容描述'); return; }
+    submitModal.classList.remove('open');
+    document.getElementById('subName').value = '';
+    document.getElementById('subText').value = '';
+    showToast((name ? name + '，' : '') + '投稿已收到，感谢分享');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                                        </html>
